@@ -1,60 +1,60 @@
 {
-  "published_at": "2026-11-29T09:43:51.480620+00:00",
+  "published_at": "2026-11-29T18:26:43.066267+00:00",
   "cities": [
     {
       "city": "Manila",
       "lat": 14.5995,
       "lon": 120.9842,
-      "temp": 31,
-      "feels_like": 35,
-      "humidity": 62,
-      "wind": 20,
-      "description": "Few Clouds",
-      "observed_at": "2026-11-29T09:40:35+00:00"
+      "temp": 28,
+      "feels_like": 31,
+      "humidity": 81,
+      "wind": 7,
+      "description": "Light Rain",
+      "observed_at": "2026-11-29T18:20:11+00:00"
     },
     {
       "city": "Cebu City",
       "lat": 10.3157,
       "lon": 123.8854,
-      "temp": 29,
-      "feels_like": 34,
-      "humidity": 79,
-      "wind": 17,
-      "description": "Few Clouds",
-      "observed_at": "2026-11-29T09:40:25+00:00"
+      "temp": 27,
+      "feels_like": 30,
+      "humidity": 89,
+      "wind": 9,
+      "description": "Light Rain",
+      "observed_at": "2026-11-29T18:19:19+00:00"
     },
     {
       "city": "Davao City",
       "lat": 7.1907,
       "lon": 125.4553,
-      "temp": 30,
-      "feels_like": 37,
-      "humidity": 79,
+      "temp": 25,
+      "feels_like": 26,
+      "humidity": 89,
       "wind": 4,
-      "description": "Few Clouds",
-      "observed_at": "2026-11-29T09:43:51+00:00"
+      "description": "Clear Sky",
+      "observed_at": "2026-11-29T18:26:42+00:00"
     },
     {
       "city": "Makati",
       "lat": 14.5547,
       "lon": 121.05,
-      "temp": 31,
-      "feels_like": 35,
-      "humidity": 63,
-      "wind": 20,
-      "description": "Few Clouds",
-      "observed_at": "2026-11-29T09:43:51+00:00"
+      "temp": 27,
+      "feels_like": 31,
+      "humidity": 81,
+      "wind": 7,
+      "description": "Moderate Rain",
+      "observed_at": "2026-11-29T18:26:43+00:00"
     },
     {
       "city": "Quezon City",
       "lat": 14.676,
       "lon": 121.0437,
-      "temp": 30,
-      "feels_like": 33,
-      "humidity": 58,
-      "wind": 20,
-      "description": "Few Clouds",
-      "observed_at": "2026-11-29T09:36:27+00:00"
+      "temp": 27,
+      "feels_like": 30,
+      "humidity": 78,
+      "wind": 7,
+      "description": "Light Rain",
+      "observed_at": "2026-11-29T18:19:08+00:00"
     }
   ]
 }
