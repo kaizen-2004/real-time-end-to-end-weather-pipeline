@@ -1,27 +1,27 @@
 {
-  "published_at": "2026-12-04T16:16:26.356065+00:00",
+  "published_at": "2026-12-04T23:24:37.045693+00:00",
   "cities": [
     {
       "city": "Manila",
       "lat": 14.5995,
       "lon": 120.9842,
       "temp": 27,
-      "feels_like": 29,
+      "feels_like": 30,
       "humidity": 83,
       "wind": 9,
-      "description": "Few Clouds",
-      "observed_at": "2026-12-04T16:16:26+00:00"
+      "description": "Broken Clouds",
+      "observed_at": "2026-12-04T23:21:12+00:00"
     },
     {
       "city": "Cebu City",
       "lat": 10.3157,
       "lon": 123.8854,
-      "temp": 27,
-      "feels_like": 30,
-      "humidity": 89,
-      "wind": 4,
-      "description": "Clear Sky",
-      "observed_at": "2026-12-04T16:16:26+00:00"
+      "temp": 28,
+      "feels_like": 32,
+      "humidity": 83,
+      "wind": 7,
+      "description": "Few Clouds",
+      "observed_at": "2026-12-04T23:24:36+00:00"
     },
     {
       "city": "Davao City",
@@ -29,32 +29,32 @@
       "lon": 125.4553,
       "temp": 25,
       "feels_like": 26,
-      "humidity": 94,
+      "humidity": 93,
       "wind": 3,
-      "description": "Light Rain",
-      "observed_at": "2026-12-04T16:16:26+00:00"
+      "description": "Scattered Clouds",
+      "observed_at": "2026-12-04T23:24:36+00:00"
     },
     {
       "city": "Makati",
       "lat": 14.5547,
       "lon": 121.05,
       "temp": 27,
-      "feels_like": 27,
+      "feels_like": 29,
       "humidity": 83,
-      "wind": 9,
-      "description": "Few Clouds",
-      "observed_at": "2026-12-04T16:16:26+00:00"
+      "wind": 10,
+      "description": "Broken Clouds",
+      "observed_at": "2026-12-04T23:24:36+00:00"
     },
     {
       "city": "Quezon City",
       "lat": 14.676,
       "lon": 121.0437,
       "temp": 27,
-      "feels_like": 27,
+      "feels_like": 29,
       "humidity": 83,
       "wind": 9,
-      "description": "Few Clouds",
-      "observed_at": "2026-12-04T16:16:26+00:00"
+      "description": "Broken Clouds",
+      "observed_at": "2026-12-04T23:24:37+00:00"
     }
   ]
 }
