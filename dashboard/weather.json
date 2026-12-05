@@ -1,16 +1,16 @@
 {
-  "published_at": "2026-12-05T13:57:26.627968+00:00",
+  "published_at": "2026-12-05T21:43:53.276342+00:00",
   "cities": [
     {
       "city": "Manila",
       "lat": 14.5995,
       "lon": 120.9842,
-      "temp": 28,
-      "feels_like": 30,
-      "humidity": 72,
-      "wind": 9,
+      "temp": 26,
+      "feels_like": 27,
+      "humidity": 80,
+      "wind": 6,
       "description": "Few Clouds",
-      "observed_at": "2026-12-05T13:53:42+00:00"
+      "observed_at": "2026-12-05T21:40:35+00:00"
     },
     {
       "city": "Cebu City",
@@ -18,43 +18,43 @@
       "lon": 123.8854,
       "temp": 26,
       "feels_like": 27,
-      "humidity": 94,
-      "wind": 11,
-      "description": "Light Intensity Shower Rain",
-      "observed_at": "2026-12-05T13:57:26+00:00"
+      "humidity": 89,
+      "wind": 9,
+      "description": "Broken Clouds",
+      "observed_at": "2026-12-05T21:40:25+00:00"
     },
     {
       "city": "Davao City",
       "lat": 7.1907,
       "lon": 125.4553,
-      "temp": 26,
-      "feels_like": 27,
-      "humidity": 91,
-      "wind": 3,
-      "description": "Clear Sky",
-      "observed_at": "2026-12-05T13:57:26+00:00"
+      "temp": 25,
+      "feels_like": 26,
+      "humidity": 98,
+      "wind": 2,
+      "description": "Light Rain",
+      "observed_at": "2026-12-05T21:43:35+00:00"
     },
     {
       "city": "Makati",
       "lat": 14.5547,
       "lon": 121.05,
-      "temp": 28,
-      "feels_like": 30,
-      "humidity": 72,
-      "wind": 9,
+      "temp": 26,
+      "feels_like": 26,
+      "humidity": 80,
+      "wind": 6,
       "description": "Few Clouds",
-      "observed_at": "2026-12-05T13:50:28+00:00"
+      "observed_at": "2026-12-05T21:35:28+00:00"
     },
     {
       "city": "Quezon City",
       "lat": 14.676,
       "lon": 121.0437,
-      "temp": 28,
-      "feels_like": 30,
-      "humidity": 69,
-      "wind": 9,
+      "temp": 26,
+      "feels_like": 26,
+      "humidity": 78,
+      "wind": 6,
       "description": "Few Clouds",
-      "observed_at": "2026-12-05T13:53:09+00:00"
+      "observed_at": "2026-12-05T21:38:36+00:00"
     }
   ]
 }
