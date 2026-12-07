@@ -1,16 +1,16 @@
 {
-  "published_at": "2026-12-07T01:22:38.078881+00:00",
+  "published_at": "2026-12-07T10:09:05.670053+00:00",
   "cities": [
     {
       "city": "Manila",
       "lat": 14.5995,
       "lon": 120.9842,
-      "temp": 30,
-      "feels_like": 35,
-      "humidity": 70,
+      "temp": 29,
+      "feels_like": 33,
+      "humidity": 73,
       "wind": 13,
       "description": "Few Clouds",
-      "observed_at": "2026-12-07T01:17:33+00:00"
+      "observed_at": "2026-12-07T10:09:05+00:00"
     },
     {
       "city": "Cebu City",
@@ -19,42 +19,42 @@
       "temp": 29,
       "feels_like": 34,
       "humidity": 79,
-      "wind": 15,
+      "wind": 17,
       "description": "Broken Clouds",
-      "observed_at": "2026-12-07T01:22:37+00:00"
+      "observed_at": "2026-12-07T10:05:33+00:00"
     },
     {
       "city": "Davao City",
       "lat": 7.1907,
       "lon": 125.4553,
-      "temp": 27,
-      "feels_like": 29,
+      "temp": 28,
+      "feels_like": 32,
       "humidity": 79,
-      "wind": 8,
-      "description": "Broken Clouds",
-      "observed_at": "2026-12-07T01:22:38+00:00"
+      "wind": 3,
+      "description": "Light Rain",
+      "observed_at": "2026-12-07T10:09:05+00:00"
     },
     {
       "city": "Makati",
       "lat": 14.5547,
       "lon": 121.05,
-      "temp": 30,
+      "temp": 29,
       "feels_like": 34,
-      "humidity": 70,
-      "wind": 13,
-      "description": "Few Clouds",
-      "observed_at": "2026-12-07T01:17:01+00:00"
+      "humidity": 71,
+      "wind": 17,
+      "description": "Scattered Clouds",
+      "observed_at": "2026-12-07T10:05:28+00:00"
     },
     {
       "city": "Quezon City",
       "lat": 14.676,
       "lon": 121.0437,
-      "temp": 30,
-      "feels_like": 33,
-      "humidity": 66,
+      "temp": 29,
+      "feels_like": 32,
+      "humidity": 70,
       "wind": 13,
       "description": "Few Clouds",
-      "observed_at": "2026-12-07T01:18:59+00:00"
+      "observed_at": "2026-12-07T10:09:05+00:00"
     }
   ]
 }
