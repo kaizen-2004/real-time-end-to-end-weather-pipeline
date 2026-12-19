@@ -1,38 +1,38 @@
 {
-  "published_at": "2026-12-19T20:47:01.290938+00:00",
+  "published_at": "2026-12-19T23:40:45.341015+00:00",
   "cities": [
     {
       "city": "Manila",
       "lat": 14.5995,
       "lon": 120.9842,
-      "temp": 28,
+      "temp": 27,
       "feels_like": 31,
-      "humidity": 78,
-      "wind": 13,
-      "description": "Broken Clouds",
-      "observed_at": "2026-12-19T20:39:50+00:00"
+      "humidity": 83,
+      "wind": 4,
+      "description": "Few Clouds",
+      "observed_at": "2026-12-19T23:30:48+00:00"
     },
     {
       "city": "Cebu City",
       "lat": 10.3157,
       "lon": 123.8854,
-      "temp": 27,
-      "feels_like": 30,
-      "humidity": 89,
-      "wind": 7,
-      "description": "Broken Clouds",
-      "observed_at": "2026-12-19T20:35:58+00:00"
+      "temp": 26,
+      "feels_like": 27,
+      "humidity": 94,
+      "wind": 13,
+      "description": "Heavy Intensity Shower Rain",
+      "observed_at": "2026-12-19T23:40:45+00:00"
     },
     {
       "city": "Davao City",
       "lat": 7.1907,
       "lon": 125.4553,
-      "temp": 26,
-      "feels_like": 27,
-      "humidity": 91,
-      "wind": 4,
+      "temp": 28,
+      "feels_like": 31,
+      "humidity": 82,
+      "wind": 7,
       "description": "Clear Sky",
-      "observed_at": "2026-12-19T20:47:01+00:00"
+      "observed_at": "2026-12-19T23:40:45+00:00"
     },
     {
       "city": "Makati",
@@ -40,10 +40,10 @@
       "lon": 121.05,
       "temp": 27,
       "feels_like": 30,
-      "humidity": 78,
-      "wind": 13,
-      "description": "Broken Clouds",
-      "observed_at": "2026-12-19T20:47:01+00:00"
+      "humidity": 83,
+      "wind": 4,
+      "description": "Few Clouds",
+      "observed_at": "2026-12-19T23:35:27+00:00"
     },
     {
       "city": "Quezon City",
@@ -51,10 +51,10 @@
       "lon": 121.0437,
       "temp": 27,
       "feels_like": 30,
-      "humidity": 74,
-      "wind": 13,
-      "description": "Broken Clouds",
-      "observed_at": "2026-12-19T20:43:06+00:00"
+      "humidity": 83,
+      "wind": 4,
+      "description": "Few Clouds",
+      "observed_at": "2026-12-19T23:26:28+00:00"
     }
   ]
 }
