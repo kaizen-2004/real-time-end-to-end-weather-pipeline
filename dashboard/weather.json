@@ -1,60 +1,60 @@
 {
-  "published_at": "2026-12-20T22:59:42.131977+00:00",
+  "published_at": "2026-12-21T01:56:03.973902+00:00",
   "cities": [
     {
       "city": "Manila",
       "lat": 14.5995,
       "lon": 120.9842,
-      "temp": 27,
-      "feels_like": 30,
-      "humidity": 80,
-      "wind": 6,
-      "description": "Broken Clouds",
-      "observed_at": "2026-12-20T22:50:37+00:00"
+      "temp": 31,
+      "feels_like": 35,
+      "humidity": 62,
+      "wind": 7,
+      "description": "Few Clouds",
+      "observed_at": "2026-12-21T01:49:09+00:00"
     },
     {
       "city": "Cebu City",
       "lat": 10.3157,
       "lon": 123.8854,
-      "temp": 25,
-      "feels_like": 26,
-      "humidity": 94,
-      "wind": 4,
-      "description": "Clear Sky",
-      "observed_at": "2026-12-20T22:50:26+00:00"
+      "temp": 28,
+      "feels_like": 32,
+      "humidity": 83,
+      "wind": 17,
+      "description": "Scattered Clouds",
+      "observed_at": "2026-12-21T01:50:12+00:00"
     },
     {
       "city": "Davao City",
       "lat": 7.1907,
       "lon": 125.4553,
-      "temp": 26,
-      "feels_like": 26,
-      "humidity": 78,
-      "wind": 3,
-      "description": "Clear Sky",
-      "observed_at": "2026-12-20T22:59:42+00:00"
+      "temp": 29,
+      "feels_like": 32,
+      "humidity": 67,
+      "wind": 12,
+      "description": "Few Clouds",
+      "observed_at": "2026-12-21T01:56:03+00:00"
     },
     {
       "city": "Makati",
       "lat": 14.5547,
       "lon": 121.05,
-      "temp": 27,
-      "feels_like": 29,
-      "humidity": 80,
-      "wind": 6,
-      "description": "Broken Clouds",
-      "observed_at": "2026-12-20T22:50:14+00:00"
+      "temp": 31,
+      "feels_like": 35,
+      "humidity": 62,
+      "wind": 7,
+      "description": "Few Clouds",
+      "observed_at": "2026-12-21T01:56:03+00:00"
     },
     {
       "city": "Quezon City",
       "lat": 14.676,
       "lon": 121.0437,
-      "temp": 27,
-      "feels_like": 29,
-      "humidity": 78,
-      "wind": 6,
-      "description": "Broken Clouds",
-      "observed_at": "2026-12-20T22:50:43+00:00"
+      "temp": 31,
+      "feels_like": 34,
+      "humidity": 58,
+      "wind": 7,
+      "description": "Few Clouds",
+      "observed_at": "2026-12-21T01:53:53+00:00"
     }
   ]
 }
