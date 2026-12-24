@@ -1,60 +1,60 @@
 {
-  "published_at": "2026-12-23T20:22:02.803789+00:00",
+  "published_at": "2026-12-24T00:36:06.762929+00:00",
   "cities": [
     {
       "city": "Manila",
       "lat": 14.5995,
       "lon": 120.9842,
-      "temp": 26,
-      "feels_like": 27,
-      "humidity": 84,
+      "temp": 29,
+      "feels_like": 33,
+      "humidity": 67,
       "wind": 4,
-      "description": "Broken Clouds",
-      "observed_at": "2026-12-23T20:22:02+00:00"
+      "description": "Few Clouds",
+      "observed_at": "2026-12-24T00:35:06+00:00"
     },
     {
       "city": "Cebu City",
       "lat": 10.3157,
       "lon": 123.8854,
-      "temp": 27,
-      "feels_like": 30,
-      "humidity": 89,
-      "wind": 22,
-      "description": "Light Rain",
-      "observed_at": "2026-12-23T20:22:02+00:00"
+      "temp": 28,
+      "feels_like": 32,
+      "humidity": 83,
+      "wind": 20,
+      "description": "Broken Clouds",
+      "observed_at": "2026-12-24T00:36:06+00:00"
     },
     {
       "city": "Davao City",
       "lat": 7.1907,
       "lon": 125.4553,
-      "temp": 27,
-      "feels_like": 30,
-      "humidity": 86,
-      "wind": 4,
+      "temp": 28,
+      "feels_like": 33,
+      "humidity": 77,
+      "wind": 10,
       "description": "Overcast Clouds",
-      "observed_at": "2026-12-23T20:22:02+00:00"
+      "observed_at": "2026-12-24T00:36:06+00:00"
     },
     {
       "city": "Makati",
       "lat": 14.5547,
       "lon": 121.05,
-      "temp": 26,
-      "feels_like": 27,
-      "humidity": 84,
+      "temp": 29,
+      "feels_like": 32,
+      "humidity": 67,
       "wind": 4,
-      "description": "Broken Clouds",
-      "observed_at": "2026-12-23T20:22:02+00:00"
+      "description": "Few Clouds",
+      "observed_at": "2026-12-24T00:36:06+00:00"
     },
     {
       "city": "Quezon City",
       "lat": 14.676,
       "lon": 121.0437,
-      "temp": 26,
-      "feels_like": 26,
-      "humidity": 83,
+      "temp": 29,
+      "feels_like": 32,
+      "humidity": 65,
       "wind": 4,
-      "description": "Broken Clouds",
-      "observed_at": "2026-12-23T20:22:02+00:00"
+      "description": "Few Clouds",
+      "observed_at": "2026-12-24T00:36:06+00:00"
     }
   ]
 }
