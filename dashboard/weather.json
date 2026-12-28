@@ -1,60 +1,60 @@
 {
-  "published_at": "2026-12-28T10:43:29.739032+00:00",
+  "published_at": "2026-12-28T21:17:53.582829+00:00",
   "cities": [
     {
       "city": "Manila",
       "lat": 14.5995,
       "lon": 120.9842,
-      "temp": 28,
-      "feels_like": 31,
-      "humidity": 79,
-      "wind": 4,
+      "temp": 26,
+      "feels_like": 26,
+      "humidity": 86,
+      "wind": 7,
       "description": "Scattered Clouds",
-      "observed_at": "2026-12-28T10:40:58+00:00"
+      "observed_at": "2026-12-28T21:15:01+00:00"
     },
     {
       "city": "Cebu City",
       "lat": 10.3157,
       "lon": 123.8854,
-      "temp": 29,
-      "feels_like": 33,
-      "humidity": 74,
-      "wind": 13,
-      "description": "Broken Clouds",
-      "observed_at": "2026-12-28T10:34:46+00:00"
+      "temp": 23,
+      "feels_like": 24,
+      "humidity": 91,
+      "wind": 12,
+      "description": "Scattered Clouds",
+      "observed_at": "2026-12-28T21:10:30+00:00"
     },
     {
       "city": "Davao City",
       "lat": 7.1907,
       "lon": 125.4553,
-      "temp": 25,
-      "feels_like": 27,
-      "humidity": 95,
-      "wind": 1,
-      "description": "Broken Clouds",
-      "observed_at": "2026-12-28T10:34:47+00:00"
+      "temp": 26,
+      "feels_like": 26,
+      "humidity": 87,
+      "wind": 4,
+      "description": "Overcast Clouds",
+      "observed_at": "2026-12-28T21:17:53+00:00"
     },
     {
       "city": "Makati",
       "lat": 14.5547,
       "lon": 121.05,
-      "temp": 28,
-      "feels_like": 31,
-      "humidity": 79,
-      "wind": 5,
-      "description": "Scattered Clouds",
-      "observed_at": "2026-12-28T10:43:29+00:00"
+      "temp": 26,
+      "feels_like": 26,
+      "humidity": 88,
+      "wind": 6,
+      "description": "Broken Clouds",
+      "observed_at": "2026-12-28T21:17:53+00:00"
     },
     {
       "city": "Quezon City",
       "lat": 14.676,
       "lon": 121.0437,
-      "temp": 28,
-      "feels_like": 31,
-      "humidity": 78,
+      "temp": 25,
+      "feels_like": 26,
+      "humidity": 88,
       "wind": 4,
       "description": "Scattered Clouds",
-      "observed_at": "2026-12-28T10:43:29+00:00"
+      "observed_at": "2026-12-28T21:10:51+00:00"
     }
   ]
 }
