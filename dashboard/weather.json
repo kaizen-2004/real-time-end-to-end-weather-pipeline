@@ -1,60 +1,60 @@
 {
-  "published_at": "2026-12-27T22:44:30.920433+00:00",
+  "published_at": "2026-12-28T02:35:28.732485+00:00",
   "cities": [
     {
       "city": "Manila",
       "lat": 14.5995,
       "lon": 120.9842,
-      "temp": 25,
-      "feels_like": 25,
-      "humidity": 84,
+      "temp": 27,
+      "feels_like": 29,
+      "humidity": 79,
       "wind": 6,
-      "description": "Light Rain",
-      "observed_at": "2026-12-27T22:44:30+00:00"
+      "description": "Broken Clouds",
+      "observed_at": "2026-12-28T02:25:30+00:00"
     },
     {
       "city": "Cebu City",
       "lat": 10.3157,
       "lon": 123.8854,
-      "temp": 26,
-      "feels_like": 27,
-      "humidity": 89,
-      "wind": 7,
+      "temp": 30,
+      "feels_like": 36,
+      "humidity": 74,
+      "wind": 17,
       "description": "Broken Clouds",
-      "observed_at": "2026-12-27T22:44:30+00:00"
+      "observed_at": "2026-12-28T02:32:23+00:00"
     },
     {
       "city": "Davao City",
       "lat": 7.1907,
       "lon": 125.4553,
-      "temp": 26,
-      "feels_like": 26,
-      "humidity": 87,
-      "wind": 3,
+      "temp": 30,
+      "feels_like": 34,
+      "humidity": 67,
+      "wind": 11,
       "description": "Broken Clouds",
-      "observed_at": "2026-12-27T22:44:30+00:00"
+      "observed_at": "2026-12-28T02:32:23+00:00"
     },
     {
       "city": "Makati",
       "lat": 14.5547,
       "lon": 121.05,
-      "temp": 24,
-      "feels_like": 25,
-      "humidity": 84,
+      "temp": 27,
+      "feels_like": 30,
+      "humidity": 80,
       "wind": 6,
-      "description": "Light Rain",
-      "observed_at": "2026-12-27T22:44:30+00:00"
+      "description": "Broken Clouds",
+      "observed_at": "2026-12-28T02:35:28+00:00"
     },
     {
       "city": "Quezon City",
       "lat": 14.676,
       "lon": 121.0437,
-      "temp": 24,
-      "feels_like": 25,
-      "humidity": 83,
+      "temp": 27,
+      "feels_like": 29,
+      "humidity": 78,
       "wind": 6,
       "description": "Broken Clouds",
-      "observed_at": "2026-12-27T22:44:30+00:00"
+      "observed_at": "2026-12-28T02:35:28+00:00"
     }
   ]
 }
